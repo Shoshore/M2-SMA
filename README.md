@@ -21,3 +21,6 @@ Create a file named `config.py` that contains a variable string named "API_key".
 This API key is a pasword to run your Google LLM, you can obtain one free by going on this [website](https://aistudio.google.com/api-keys).
 
 Then run the program `main.py`.
+## Result
+![](./result1.png)
+![](./result2.png)
